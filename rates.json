@@ -89,303 +89,303 @@
   "rates": [
     {
       "key": "GBPEUR",
-      "rate": 1.1981
+      "rate": 1.1984
     },
     {
       "key": "GBPSEK",
-      "rate": 13.4309
+      "rate": 13.4325
     },
     {
       "key": "GBPPLN",
-      "rate": 5.346
+      "rate": 5.3188
     },
     {
       "key": "GBPUSD",
-      "rate": 1.3067
+      "rate": 1.3041
     },
     {
       "key": "GBPCAD",
-      "rate": 1.8641
+      "rate": 1.859
     },
     {
       "key": "GBPMXN",
-      "rate": 25.667
+      "rate": 25.589
     },
     {
       "key": "GBPBRL",
-      "rate": 7.2687
+      "rate": 7.2774
     },
     {
       "key": "GBPJPY",
-      "rate": 208.81
+      "rate": 209.48
     },
     {
       "key": "GBPINR",
-      "rate": 120.56
+      "rate": 120.8
     },
     {
       "key": "GBPAUD",
-      "rate": 1.9708
+      "rate": 1.9654
     },
     {
       "key": "GBPSGD",
-      "rate": 1.6863
+      "rate": 1.686
     },
     {
       "key": "GBPAED",
-      "rate": 4.7989
+      "rate": 4.7892
     },
     {
       "key": "GBPSAR",
-      "rate": 4.9002
+      "rate": 4.8903
     },
     {
       "key": "GBPTRY",
-      "rate": 66.406
+      "rate": 66.307
     },
     {
       "key": "GBPEGP",
-      "rate": 71.098
+      "rate": 70.518
     },
     {
       "key": "GBPCHF",
-      "rate": 1.0986
+      "rate": 1.1029
     },
     {
       "key": "EURGBP",
-      "rate": 0.83468
+      "rate": 0.83445
     },
     {
       "key": "EURSEK",
-      "rate": 11.2105
+      "rate": 11.2088
     },
     {
       "key": "EURPLN",
-      "rate": 4.4622
+      "rate": 4.4383
     },
     {
       "key": "EURUSD",
-      "rate": 1.0907
+      "rate": 1.0882
     },
     {
       "key": "EURCAD",
-      "rate": 1.5559
+      "rate": 1.5512
     },
     {
       "key": "EURMXN",
-      "rate": 21.424
+      "rate": 21.353
     },
     {
       "key": "EURBRL",
-      "rate": 6.067
+      "rate": 6.0726
     },
     {
       "key": "EURJPY",
-      "rate": 174.29
+      "rate": 174.8
     },
     {
       "key": "EURINR",
-      "rate": 100.63
+      "rate": 100.8
     },
     {
       "key": "EURAUD",
-      "rate": 1.645
+      "rate": 1.64
     },
     {
       "key": "EURSGD",
-      "rate": 1.4076
+      "rate": 1.4069
     },
     {
       "key": "EURAED",
-      "rate": 4.0055
+      "rate": 3.9964
     },
     {
       "key": "EURSAR",
-      "rate": 4.0901
+      "rate": 4.0807
     },
     {
       "key": "EURTRY",
-      "rate": 55.427
+      "rate": 55.33
     },
     {
       "key": "EUREGP",
-      "rate": 59.344
+      "rate": 58.844
     },
     {
       "key": "EURCHF",
-      "rate": 0.917
+      "rate": 0.92031
     },
     {
       "key": "SEKGBP",
-      "rate": 0.074455
+      "rate": 0.074446
     },
     {
       "key": "SEKEUR",
-      "rate": 0.089202
+      "rate": 0.089216
     },
     {
       "key": "SEKPLN",
-      "rate": 0.39804
+      "rate": 0.39596
     },
     {
       "key": "SEKUSD",
-      "rate": 0.097291
+      "rate": 0.097083
     },
     {
       "key": "SEKCAD",
-      "rate": 0.13879
+      "rate": 0.1384
     },
     {
       "key": "SEKMXN",
-      "rate": 1.9111
+      "rate": 1.905
     },
     {
       "key": "SEKBRL",
-      "rate": 0.54119
+      "rate": 0.54177
     },
     {
       "key": "SEKJPY",
-      "rate": 15.5467
+      "rate": 15.595
     },
     {
       "key": "SEKINR",
-      "rate": 8.9761
+      "rate": 8.9931
     },
     {
       "key": "SEKAUD",
-      "rate": 0.14674
+      "rate": 0.14631
     },
     {
       "key": "SEKSGD",
-      "rate": 0.12556
+      "rate": 0.12552
     },
     {
       "key": "SEKAED",
-      "rate": 0.3573
+      "rate": 0.35654
     },
     {
       "key": "SEKSAR",
-      "rate": 0.36484
+      "rate": 0.36406
     },
     {
       "key": "SEKTRY",
-      "rate": 4.9442
+      "rate": 4.9363
     },
     {
       "key": "SEKEGP",
-      "rate": 5.2936
+      "rate": 5.2498
     },
     {
       "key": "SEKCHF",
-      "rate": 0.081798
+      "rate": 0.082106
     },
     {
       "key": "PLNGBP",
-      "rate": 0.18706
+      "rate": 0.18801
     },
     {
       "key": "PLNEUR",
-      "rate": 0.22411
+      "rate": 0.22531
     },
     {
       "key": "PLNSEK",
-      "rate": 2.5123
+      "rate": 2.5255
     },
     {
       "key": "PLNUSD",
-      "rate": 0.24443
+      "rate": 0.24518
     },
     {
       "key": "PLNCAD",
-      "rate": 0.34868
+      "rate": 0.34952
     },
     {
       "key": "PLNMXN",
-      "rate": 4.8012
+      "rate": 4.811
     },
     {
       "key": "PLNBRL",
-      "rate": 1.3597
+      "rate": 1.3682
     },
     {
       "key": "PLNJPY",
-      "rate": 39.059
+      "rate": 39.385
     },
     {
       "key": "PLNINR",
-      "rate": 22.551
+      "rate": 22.712
     },
     {
       "key": "PLNAUD",
-      "rate": 0.36865
+      "rate": 0.36951
     },
     {
       "key": "PLNSGD",
-      "rate": 0.31544
+      "rate": 0.31699
     },
     {
       "key": "PLNAED",
-      "rate": 0.89766
+      "rate": 0.90043
     },
     {
       "key": "PLNSAR",
-      "rate": 0.91661
+      "rate": 0.91943
     },
     {
       "key": "PLNTRY",
-      "rate": 12.4215
+      "rate": 12.4665
     },
     {
       "key": "PLNEGP",
-      "rate": 13.2993
+      "rate": 13.2583
     },
     {
       "key": "PLNCHF",
-      "rate": 0.2055
+      "rate": 0.20736
     },
     {
       "key": "USDGBP",
-      "rate": 0.76528
+      "rate": 0.76683
     },
     {
       "key": "USDEUR",
-      "rate": 0.91686
+      "rate": 0.91896
     },
     {
       "key": "USDSEK",
-      "rate": 10.2784
+      "rate": 10.3004
     },
     {
       "key": "USDPLN",
-      "rate": 4.0912
+      "rate": 4.0786
     },
     {
       "key": "USDCAD",
-      "rate": 1.4265
+      "rate": 1.4255
     },
     {
       "key": "USDMXN",
-      "rate": 19.6426
+      "rate": 19.6222
     },
     {
       "key": "USDBRL",
-      "rate": 5.5626
+      "rate": 5.5805
     },
     {
       "key": "USDJPY",
-      "rate": 159.8
+      "rate": 160.64
     },
     {
       "key": "USDINR",
-      "rate": 92.26
+      "rate": 92.63
     },
     {
       "key": "USDAUD",
-      "rate": 1.5082
+      "rate": 1.5071
     },
     {
       "key": "USDSGD",
-      "rate": 1.2905
+      "rate": 1.2929
     },
     {
       "key": "USDAED",
@@ -397,479 +397,479 @@
     },
     {
       "key": "USDTRY",
-      "rate": 50.819
+      "rate": 50.846
     },
     {
       "key": "USDEGP",
-      "rate": 54.41
+      "rate": 54.075
     },
     {
       "key": "USDCHF",
-      "rate": 0.84075
+      "rate": 0.84573
     },
     {
       "key": "CADGBP",
-      "rate": 0.53646
+      "rate": 0.53792
     },
     {
       "key": "CADEUR",
-      "rate": 0.64272
+      "rate": 0.64464
     },
     {
       "key": "CADSEK",
-      "rate": 7.2052
+      "rate": 7.2256
     },
     {
       "key": "CADPLN",
-      "rate": 2.8679
+      "rate": 2.8611
     },
     {
       "key": "CADUSD",
-      "rate": 0.701
+      "rate": 0.70149
     },
     {
       "key": "CADMXN",
-      "rate": 13.7695
+      "rate": 13.7647
     },
     {
       "key": "CADBRL",
-      "rate": 3.8994
+      "rate": 3.9147
     },
     {
       "key": "CADJPY",
-      "rate": 112.02
+      "rate": 112.68
     },
     {
       "key": "CADINR",
-      "rate": 64.675
+      "rate": 64.981
     },
     {
       "key": "CADAUD",
-      "rate": 1.0573
+      "rate": 1.0572
     },
     {
       "key": "CADSGD",
-      "rate": 0.90466
+      "rate": 0.90694
     },
     {
       "key": "CADAED",
-      "rate": 2.5744
+      "rate": 2.5762
     },
     {
       "key": "CADSAR",
-      "rate": 2.6288
+      "rate": 2.6306
     },
     {
       "key": "CADTRY",
-      "rate": 35.624
+      "rate": 35.668
     },
     {
       "key": "CADEGP",
-      "rate": 38.141
+      "rate": 37.933
     },
     {
       "key": "CADCHF",
-      "rate": 0.58937
+      "rate": 0.59327
     },
     {
       "key": "MXNGBP",
-      "rate": 0.03896
+      "rate": 0.03908
     },
     {
       "key": "MXNEUR",
-      "rate": 0.046677
+      "rate": 0.046833
     },
     {
       "key": "MXNSEK",
-      "rate": 0.52327
+      "rate": 0.52494
     },
     {
       "key": "MXNPLN",
-      "rate": 0.20828
+      "rate": 0.20786
     },
     {
       "key": "MXNUSD",
-      "rate": 0.05091
+      "rate": 0.050963
     },
     {
       "key": "MXNCAD",
-      "rate": 0.072624
+      "rate": 0.072649
     },
     {
       "key": "MXNBRL",
-      "rate": 0.28319
+      "rate": 0.2844
     },
     {
       "key": "MXNJPY",
-      "rate": 8.1352
+      "rate": 8.1864
     },
     {
       "key": "MXNINR",
-      "rate": 4.697
+      "rate": 4.7208
     },
     {
       "key": "MXNAUD",
-      "rate": 0.076783
+      "rate": 0.076806
     },
     {
       "key": "MXNSGD",
-      "rate": 0.0657
+      "rate": 0.065888
     },
     {
       "key": "MXNAED",
-      "rate": 0.18697
+      "rate": 0.18716
     },
     {
       "key": "MXNSAR",
-      "rate": 0.19091
+      "rate": 0.19111
     },
     {
       "key": "MXNTRY",
-      "rate": 2.5872
+      "rate": 2.5913
     },
     {
       "key": "MXNEGP",
-      "rate": 2.77
+      "rate": 2.7558
     },
     {
       "key": "MXNCHF",
-      "rate": 0.042803
+      "rate": 0.043101
     },
     {
       "key": "BRLGBP",
-      "rate": 0.13758
+      "rate": 0.13741
     },
     {
       "key": "BRLEUR",
-      "rate": 0.16483
+      "rate": 0.16467
     },
     {
       "key": "BRLSEK",
-      "rate": 1.8478
+      "rate": 1.8458
     },
     {
       "key": "BRLPLN",
-      "rate": 0.73548
+      "rate": 0.73087
     },
     {
       "key": "BRLUSD",
-      "rate": 0.17977
+      "rate": 0.17919
     },
     {
       "key": "BRLCAD",
-      "rate": 0.25645
+      "rate": 0.25545
     },
     {
       "key": "BRLMXN",
-      "rate": 3.5312
+      "rate": 3.5162
     },
     {
       "key": "BRLJPY",
-      "rate": 28.727
+      "rate": 28.785
     },
     {
       "key": "BRLINR",
-      "rate": 16.5859
+      "rate": 16.5994
     },
     {
       "key": "BRLAUD",
-      "rate": 0.27114
+      "rate": 0.27007
     },
     {
       "key": "BRLSGD",
-      "rate": 0.232
+      "rate": 0.23168
     },
     {
       "key": "BRLAED",
-      "rate": 0.66021
+      "rate": 0.65809
     },
     {
       "key": "BRLSAR",
-      "rate": 0.67415
+      "rate": 0.67198
     },
     {
       "key": "BRLTRY",
-      "rate": 9.1358
+      "rate": 9.1114
     },
     {
       "key": "BRLEGP",
-      "rate": 9.7814
+      "rate": 9.69
     },
     {
       "key": "BRLCHF",
-      "rate": 0.15114
+      "rate": 0.15155
     },
     {
       "key": "JPYGBP",
-      "rate": 0.0047891
+      "rate": 0.0047737
     },
     {
       "key": "JPYEUR",
-      "rate": 0.0057377
+      "rate": 0.0057208
     },
     {
       "key": "JPYSEK",
-      "rate": 0.064322
+      "rate": 0.064123
     },
     {
       "key": "JPYPLN",
-      "rate": 0.025603
+      "rate": 0.02539
     },
     {
       "key": "JPYUSD",
-      "rate": 0.006258
+      "rate": 0.0062253
     },
     {
       "key": "JPYCAD",
-      "rate": 0.0089272
+      "rate": 0.0088744
     },
     {
       "key": "JPYMXN",
-      "rate": 0.12292
+      "rate": 0.12215
     },
     {
       "key": "JPYBRL",
-      "rate": 0.034811
+      "rate": 0.03474
     },
     {
       "key": "JPYINR",
-      "rate": 0.57737
+      "rate": 0.57667
     },
     {
       "key": "JPYAUD",
-      "rate": 0.0094385
+      "rate": 0.0093822
     },
     {
       "key": "JPYSGD",
-      "rate": 0.0080761
+      "rate": 0.0080485
     },
     {
       "key": "JPYAED",
-      "rate": 0.022982
+      "rate": 0.022862
     },
     {
       "key": "JPYSAR",
-      "rate": 0.023467
+      "rate": 0.023345
     },
     {
       "key": "JPYTRY",
-      "rate": 0.31802
+      "rate": 0.31653
     },
     {
       "key": "JPYEGP",
-      "rate": 0.3405
+      "rate": 0.33663
     },
     {
       "key": "JPYCHF",
-      "rate": 0.0052614
+      "rate": 0.0052649
     },
     {
       "key": "INRGBP",
-      "rate": 0.0082948
+      "rate": 0.0082781
     },
     {
       "key": "INREUR",
-      "rate": 0.0099377
+      "rate": 0.0099205
     },
     {
       "key": "INRSEK",
-      "rate": 0.11141
+      "rate": 0.1112
     },
     {
       "key": "INRPLN",
-      "rate": 0.044344
+      "rate": 0.04403
     },
     {
       "key": "INRUSD",
-      "rate": 0.010839
+      "rate": 0.010795
     },
     {
       "key": "INRCAD",
-      "rate": 0.015462
+      "rate": 0.015389
     },
     {
       "key": "INRMXN",
-      "rate": 0.2129
+      "rate": 0.21183
     },
     {
       "key": "INRBRL",
-      "rate": 0.060292
+      "rate": 0.060243
     },
     {
       "key": "INRJPY",
-      "rate": 1.732
+      "rate": 1.7341
     },
     {
       "key": "INRAUD",
-      "rate": 0.016347
+      "rate": 0.01627
     },
     {
       "key": "INRSGD",
-      "rate": 0.013988
+      "rate": 0.013957
     },
     {
       "key": "INRAED",
-      "rate": 0.039806
+      "rate": 0.039646
     },
     {
       "key": "INRSAR",
-      "rate": 0.040646
+      "rate": 0.040482
     },
     {
       "key": "INRTRY",
-      "rate": 0.55082
+      "rate": 0.5489
     },
     {
       "key": "INREGP",
-      "rate": 0.58974
+      "rate": 0.58376
     },
     {
       "key": "INRCHF",
-      "rate": 0.0091128
+      "rate": 0.0091298
     },
     {
       "key": "AUDGBP",
-      "rate": 0.5074
+      "rate": 0.50881
     },
     {
       "key": "AUDEUR",
-      "rate": 0.6079
+      "rate": 0.60975
     },
     {
       "key": "AUDSEK",
-      "rate": 6.8149
+      "rate": 6.8346
     },
     {
       "key": "AUDPLN",
-      "rate": 2.7126
+      "rate": 2.7063
     },
     {
       "key": "AUDUSD",
-      "rate": 0.66303
+      "rate": 0.66352
     },
     {
       "key": "AUDCAD",
-      "rate": 0.94583
+      "rate": 0.94588
     },
     {
       "key": "AUDMXN",
-      "rate": 13.0236
+      "rate": 13.0198
     },
     {
       "key": "AUDBRL",
-      "rate": 3.6882
+      "rate": 3.7028
     },
     {
       "key": "AUDJPY",
-      "rate": 105.95
+      "rate": 106.59
     },
     {
       "key": "AUDINR",
-      "rate": 61.171
+      "rate": 61.464
     },
     {
       "key": "AUDSGD",
-      "rate": 0.85566
+      "rate": 0.85785
     },
     {
       "key": "AUDAED",
-      "rate": 2.435
+      "rate": 2.4368
     },
     {
       "key": "AUDSAR",
-      "rate": 2.4864
+      "rate": 2.4882
     },
     {
       "key": "AUDTRY",
-      "rate": 33.694
+      "rate": 33.738
     },
     {
       "key": "AUDEGP",
-      "rate": 36.075
+      "rate": 35.88
     },
     {
       "key": "AUDCHF",
-      "rate": 0.55745
+      "rate": 0.56116
     },
     {
       "key": "SGDGBP",
-      "rate": 0.593
+      "rate": 0.59312
     },
     {
       "key": "SGDEUR",
-      "rate": 0.71045
+      "rate": 0.71079
     },
     {
       "key": "SGDSEK",
-      "rate": 7.9645
+      "rate": 7.9671
     },
     {
       "key": "SGDPLN",
-      "rate": 3.1702
+      "rate": 3.1547
     },
     {
       "key": "SGDUSD",
-      "rate": 0.77488
+      "rate": 0.77347
     },
     {
       "key": "SGDCAD",
-      "rate": 1.1054
+      "rate": 1.1026
     },
     {
       "key": "SGDMXN",
-      "rate": 15.2206
+      "rate": 15.1772
     },
     {
       "key": "SGDBRL",
-      "rate": 4.3103
+      "rate": 4.3164
     },
     {
       "key": "SGDJPY",
-      "rate": 123.82
+      "rate": 124.25
     },
     {
       "key": "SGDINR",
-      "rate": 71.491
+      "rate": 71.649
     },
     {
       "key": "SGDAUD",
-      "rate": 1.1687
+      "rate": 1.1657
     },
     {
       "key": "SGDAED",
-      "rate": 2.8457
+      "rate": 2.8406
     },
     {
       "key": "SGDSAR",
-      "rate": 2.9058
+      "rate": 2.9005
     },
     {
       "key": "SGDTRY",
-      "rate": 39.378
+      "rate": 39.328
     },
     {
       "key": "SGDEGP",
-      "rate": 42.161
+      "rate": 41.826
     },
     {
       "key": "SGDCHF",
-      "rate": 0.65148
+      "rate": 0.65414
     },
     {
       "key": "AEDGBP",
-      "rate": 0.20838
+      "rate": 0.2088
     },
     {
       "key": "AEDEUR",
-      "rate": 0.24965
+      "rate": 0.25023
     },
     {
       "key": "AEDSEK",
-      "rate": 2.7988
+      "rate": 2.8048
     },
     {
       "key": "AEDPLN",
-      "rate": 1.114
+      "rate": 1.1106
     },
     {
       "key": "AEDUSD",
@@ -877,31 +877,31 @@
     },
     {
       "key": "AEDCAD",
-      "rate": 0.38843
+      "rate": 0.38817
     },
     {
       "key": "AEDMXN",
-      "rate": 5.3486
+      "rate": 5.343
     },
     {
       "key": "AEDBRL",
-      "rate": 1.5147
+      "rate": 1.5195
     },
     {
       "key": "AEDJPY",
-      "rate": 43.511
+      "rate": 43.74
     },
     {
       "key": "AEDINR",
-      "rate": 25.122
+      "rate": 25.223
     },
     {
       "key": "AEDAUD",
-      "rate": 0.41068
+      "rate": 0.41038
     },
     {
       "key": "AEDSGD",
-      "rate": 0.3514
+      "rate": 0.35204
     },
     {
       "key": "AEDSAR",
@@ -909,31 +909,31 @@
     },
     {
       "key": "AEDTRY",
-      "rate": 13.8377
+      "rate": 13.8451
     },
     {
       "key": "AEDEGP",
-      "rate": 14.8154
+      "rate": 14.7244
     },
     {
       "key": "AEDCHF",
-      "rate": 0.22893
+      "rate": 0.23029
     },
     {
       "key": "SARGBP",
-      "rate": 0.20407
+      "rate": 0.20449
     },
     {
       "key": "SAREUR",
-      "rate": 0.2445
+      "rate": 0.24506
     },
     {
       "key": "SARSEK",
-      "rate": 2.7409
+      "rate": 2.7468
     },
     {
       "key": "SARPLN",
-      "rate": 1.091
+      "rate": 1.0876
     },
     {
       "key": "SARUSD",
@@ -941,31 +941,31 @@
     },
     {
       "key": "SARCAD",
-      "rate": 0.38041
+      "rate": 0.38014
     },
     {
       "key": "SARMXN",
-      "rate": 5.238
+      "rate": 5.2326
     },
     {
       "key": "SARBRL",
-      "rate": 1.4834
+      "rate": 1.4881
     },
     {
       "key": "SARJPY",
-      "rate": 42.612
+      "rate": 42.836
     },
     {
       "key": "SARINR",
-      "rate": 24.603
+      "rate": 24.702
     },
     {
       "key": "SARAUD",
-      "rate": 0.40219
+      "rate": 0.4019
     },
     {
       "key": "SARSGD",
-      "rate": 0.34414
+      "rate": 0.34477
     },
     {
       "key": "SARAED",
@@ -973,207 +973,207 @@
     },
     {
       "key": "SARTRY",
-      "rate": 13.5517
+      "rate": 13.559
     },
     {
       "key": "SAREGP",
-      "rate": 14.5093
+      "rate": 14.4201
     },
     {
       "key": "SARCHF",
-      "rate": 0.2242
+      "rate": 0.22553
     },
     {
       "key": "TRYGBP",
-      "rate": 0.015059
+      "rate": 0.015081
     },
     {
       "key": "TRYEUR",
-      "rate": 0.018042
+      "rate": 0.018073
     },
     {
       "key": "TRYSEK",
-      "rate": 0.20226
+      "rate": 0.20258
     },
     {
       "key": "TRYPLN",
-      "rate": 0.080505
+      "rate": 0.080215
     },
     {
       "key": "TRYUSD",
-      "rate": 0.019678
+      "rate": 0.019667
     },
     {
       "key": "TRYCAD",
-      "rate": 0.028071
+      "rate": 0.028036
     },
     {
       "key": "TRYMXN",
-      "rate": 0.38652
+      "rate": 0.38591
     },
     {
       "key": "TRYBRL",
-      "rate": 0.10946
+      "rate": 0.10975
     },
     {
       "key": "TRYJPY",
-      "rate": 3.1444
+      "rate": 3.1592
     },
     {
       "key": "TRYINR",
-      "rate": 1.8155
+      "rate": 1.8218
     },
     {
       "key": "TRYAUD",
-      "rate": 0.029679
+      "rate": 0.02964
     },
     {
       "key": "TRYSGD",
-      "rate": 0.025395
+      "rate": 0.025427
     },
     {
       "key": "TRYAED",
-      "rate": 0.072267
+      "rate": 0.072228
     },
     {
       "key": "TRYSAR",
-      "rate": 0.073792
+      "rate": 0.073752
     },
     {
       "key": "TRYEGP",
-      "rate": 1.0707
+      "rate": 1.0635
     },
     {
       "key": "TRYCHF",
-      "rate": 0.016544
+      "rate": 0.016633
     },
     {
       "key": "EGPGBP",
-      "rate": 0.014065
+      "rate": 0.014181
     },
     {
       "key": "EGPEUR",
-      "rate": 0.016851
+      "rate": 0.016994
     },
     {
       "key": "EGPSEK",
-      "rate": 0.18891
+      "rate": 0.19048
     },
     {
       "key": "EGPPLN",
-      "rate": 0.075192
+      "rate": 0.075425
     },
     {
       "key": "EGPUSD",
-      "rate": 0.018379
+      "rate": 0.018493
     },
     {
       "key": "EGPCAD",
-      "rate": 0.026218
+      "rate": 0.026362
     },
     {
       "key": "EGPMXN",
-      "rate": 0.36101
+      "rate": 0.36287
     },
     {
       "key": "EGPBRL",
-      "rate": 0.10224
+      "rate": 0.1032
     },
     {
       "key": "EGPJPY",
-      "rate": 2.9369
+      "rate": 2.9706
     },
     {
       "key": "EGPINR",
-      "rate": 1.6957
+      "rate": 1.713
     },
     {
       "key": "EGPAUD",
-      "rate": 0.02772
+      "rate": 0.027871
     },
     {
       "key": "EGPSGD",
-      "rate": 0.023719
+      "rate": 0.023909
     },
     {
       "key": "EGPAED",
-      "rate": 0.067497
+      "rate": 0.067915
     },
     {
       "key": "EGPSAR",
-      "rate": 0.068921
+      "rate": 0.069348
     },
     {
       "key": "EGPTRY",
-      "rate": 0.934
+      "rate": 0.94028
     },
     {
       "key": "EGPCHF",
-      "rate": 0.015452
+      "rate": 0.01564
     },
     {
       "key": "CHFGBP",
-      "rate": 0.91023
+      "rate": 0.90671
     },
     {
       "key": "CHFEUR",
-      "rate": 1.0905
+      "rate": 1.0866
     },
     {
       "key": "CHFSEK",
-      "rate": 12.2252
+      "rate": 12.1794
     },
     {
       "key": "CHFPLN",
-      "rate": 4.8661
+      "rate": 4.8226
     },
     {
       "key": "CHFUSD",
-      "rate": 1.1894
+      "rate": 1.1824
     },
     {
       "key": "CHFCAD",
-      "rate": 1.6967
+      "rate": 1.6856
     },
     {
       "key": "CHFMXN",
-      "rate": 23.363
+      "rate": 23.202
     },
     {
       "key": "CHFBRL",
-      "rate": 6.6162
+      "rate": 6.5985
     },
     {
       "key": "CHFJPY",
-      "rate": 190.06
+      "rate": 189.94
     },
     {
       "key": "CHFINR",
-      "rate": 109.74
+      "rate": 109.53
     },
     {
       "key": "CHFAUD",
-      "rate": 1.7939
+      "rate": 1.782
     },
     {
       "key": "CHFSGD",
-      "rate": 1.535
+      "rate": 1.5287
     },
     {
       "key": "CHFAED",
-      "rate": 4.3681
+      "rate": 4.3424
     },
     {
       "key": "CHFSAR",
-      "rate": 4.4603
+      "rate": 4.4341
     },
     {
       "key": "CHFTRY",
-      "rate": 60.444
+      "rate": 60.121
     },
     {
       "key": "CHFEGP",
-      "rate": 64.715
+      "rate": 63.939
     }
   ]
 }
